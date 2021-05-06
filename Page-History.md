@@ -1,1 +1,1 @@
-You can see the 
+You can see the history of changes via clicking "Page History" at top right.
