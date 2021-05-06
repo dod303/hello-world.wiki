@@ -45,8 +45,8 @@ Business Sections
 
 Formal Submission
 * [Submit Application](https://github.com/dod303/hello-world/wiki)
-Application Review
 
+Application Review
 * [Administrative Roles](https://github.com/dod303/hello-world/wiki)
 * [Approval Workflows](https://github.com/dod303/hello-world/wiki)
 
