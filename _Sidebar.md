@@ -3,7 +3,7 @@
 
 ## ONBOARDING
 ### Account Opening
-<br> Onboarding Portal
+Onboarding Portal
 [Onboarding Portal](https://github.com/dod303/hello-world/wiki)
 * [Onboarding Portal](https://github.com/dod303/hello-world/wiki)
 * [Portal Registration](https://github.com/dod303/hello-world/wiki)
