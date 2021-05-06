@@ -3,5 +3,7 @@
 
 ## ONBOARDING
 ### Account Opening
-#### Testing
+#### Account Funding
+
+**Testing**
 > * [Accounts](https://github.com/dod303/hello-world/wiki)
