@@ -3,7 +3,7 @@
 
 ## ONBOARDING
 ### Account Opening
-Applications
+<ins>Applications</ins>
 * [Customer Limitations](https://github.com/dod303/hello-world/wiki)
 * [Cancelation & Deletion](https://github.com/dod303/hello-world/wiki)
 
