@@ -56,7 +56,3 @@
 
 <ins>Account Funding</ins>
 * [Opening Deposit](https://github.com/dod303/hello-world/wiki)
-
-
-
-
