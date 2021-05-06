@@ -2,14 +2,10 @@
 * [Introduction](https://github.com/dod303/hello-world/wiki)
 
 ## ONBOARDING
-### Onboarding Portal
-#### Customer Limitations
-#### Data Retention
-#### Login Credentials
-#### Onboarding Users
 ### Account Opening
-### Account Review
-### Account Changes
+* [Onboarding Portal](https://github.com/dod303/hello-world/wiki)
+* [Portal Registration](https://github.com/dod303/hello-world/wiki)
+
 
 #### Account Funding
 
