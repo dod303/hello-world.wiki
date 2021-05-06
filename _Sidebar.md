@@ -5,7 +5,7 @@
 ### Account Opening
 * [Onboarding Portal](https://github.com/dod303/hello-world/wiki)
 >> testing
-> * [Portal Registration](https://github.com/dod303/hello-world/wiki)
+* [Portal Registration](https://github.com/dod303/hello-world/wiki)
 * [Initial Disclosures](https://github.com/dod303/hello-world/wiki)
 * [Email Activation](https://github.com/dod303/hello-world/wiki)
 * [Customer Identification](https://github.com/dod303/hello-world/wiki)
