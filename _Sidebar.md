@@ -49,8 +49,8 @@ Application Review
 
 * [Administrative Roles](https://github.com/dod303/hello-world/wiki)
 * [Approval Workflows](https://github.com/dod303/hello-world/wiki)
-Final Disclosures & Consent
 
+Final Disclosures & Consent
 * [General Flow](https://github.com/dod303/hello-world/wiki)
 * [Signer Requirements](https://github.com/dod303/hello-world/wiki)
 * [Initial Role Assignment](https://github.com/dod303/hello-world/wiki)
