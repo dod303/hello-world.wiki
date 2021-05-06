@@ -5,7 +5,8 @@
 ### Account Opening
 Applications
 * [Customer Limitations](https://github.com/dod303/hello-world/wiki)
-* [Cancelation & Deletion](https://github.com/dod303/hello-world/wiki)<br>
+* [Cancelation & Deletion](https://github.com/dod303/hello-world/wiki)
+
 Onboarding Portal
 * [Data Retention](https://github.com/dod303/hello-world/wiki)
 * [Login Credentials](https://github.com/dod303/hello-world/wiki)
